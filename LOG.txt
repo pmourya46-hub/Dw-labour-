@@ -1,0 +1,12 @@
+DW LABOUR - BUILD LOG
+Date: 24 Dec 2026
+index.html size: 430737 bytes
+
+ZIP CONTENTS:
+- index.html
+- manifest.json
+- sw.js
+- README.txt
+- LOG.txt
+
+PAGES: MY LABOUR, M.TABLE, SALARY SHEET, SALARY RECORD, CASHBOOK (LABOUR ADVANCE, CASH, CN-32, CN-87, KK, Annual, EXPENSES), SITE, SETTINGS (Backup/Restore, Sheet Editor, Appearance, NOTE)
