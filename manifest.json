@@ -1,1 +1,19 @@
-{"name":"DW LABOUR - ATTENDANCE BOOK","short_name":"Dw Labour","description":"Labour attendance, salary sheet, salary record and cashbook app","start_url":"index.html","display":"standalone","background_color":"#ffffff","theme_color":"#1565C0","icons":[]}
+{
+  "name": "DW LABOUR - ATTENDANCE BOOK",
+  "short_name": "Dw Labour",
+  "description": "Labour attendance, salary sheet, salary record and cashbook for personal use",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E0F2F1",
+  "theme_color": "#0EA5A0",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='90' fill='%23F59E0B'/%3E%3Ctext x='50%25' y='58%25' font-size='220' font-family='Arial' font-weight='900' text-anchor='middle'%3EDw%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
